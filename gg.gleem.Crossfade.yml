@@ -37,6 +37,6 @@ modules:
     sources:
       - type: git
         url: https://github.com/gleem-gg/crossfade.git
-        tag: v0.12.0
-        commit: 85349f592b768b10f40a841d5817699e013694ee
+        tag: v0.13.0
+        commit: 8a7e497462bee6a3bf60af822ec5a939588d114e
       - cargo-sources.json
